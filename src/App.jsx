@@ -3,9 +3,9 @@
 const NUMERO_WHATSAPP = "2250720126197";
 
 const produits = [
-  { id: 1, nom: "Sandale cuir Hermes", prix: 25000, image: "/hermes.jpg" },
-  { id: 2, nom: "Sandale cuir Chypre", prix: 25000, image: "/chypre.jpg" },
-  { id: 3, nom: "Claquette confort", prix: 25000, image: "/claquette.jpg" },
+  { id: 1, nom: "Sandale cuir Hermes", prix: 25000, image: import.meta.env.BASE_URL + "hermes.jpg" },
+  { id: 2, nom: "Sandale cuir Chypre", prix: 25000, image: import.meta.env.BASE_URL + "chypre.jpg" },
+  { id: 3, nom: "Claquette confort", prix: 25000, image: import.meta.env.BASE_URL + "claquette.jpg" },
 ];
 
 const tailles = [40, 41, 42, 43, 44, 45];
@@ -137,4 +137,5 @@ function App() {
 }
 
 export default App;
+
 
