@@ -1,0 +1,83 @@
+﻿body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 24px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.catalogue {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.carte {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.carte img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.prix {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #e67e22;
+}
+
+button {
+  background: #e67e22;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 24px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.compteur {
+  text-align: center;
+  font-weight: bold;
+}
+
+.panier {
+  background: white;
+  max-width: 700px;
+  margin: 32px auto 0;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.panier ul {
+  list-style: none;
+  padding: 0;
+}
+
+.panier li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.retirer {
+  background: #999999;
+  padding: 4px 12px;
+  font-size: 0.8rem;
+}
+
+.message {
+  font-weight: bold;
+}
