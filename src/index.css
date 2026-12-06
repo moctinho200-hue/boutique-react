@@ -81,3 +81,32 @@ button {
 .message {
   font-weight: bold;
 }
+
+.titre-section {
+  text-align: center;
+  margin: 32px 0 16px;
+}
+
+.catalogue-housse .carte img {
+  height: 180px;
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.formulaire input {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}
+
+.note {
+  font-size: 0.8rem;
+  color: #777777;
+  margin: 0;
+}
