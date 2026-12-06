@@ -1,0 +1,13 @@
+﻿name: Garder Supabase actif
+
+on:
+  schedule:
+    - cron: "0 8 */3 * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Contacter la base de donnees
+        run: curl -sS -f "https://axsxyhpywlzkqrsiztnq.supabase.co/rest/v1/products?select=id&limit=1" -H "apikey: sb_publishable_A10RU_gWsySncatRQ0CRKA_tc0kQP3c"
